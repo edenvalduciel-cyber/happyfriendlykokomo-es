@@ -329,7 +329,7 @@
 
   <div class="promo" id="edicion">
     <div class="frame">
-      <div class="art contain"><img class="gallery-slide active" src="images/diseno-bf.png" alt="Edición mensual" style="width:100%;height:100%;object-fit:contain;"></div>
+      <div class="art contain"><img class="gallery-slide active" src="images/edicion-camiseta.jpg" alt="Edición mensual" style="width:100%;height:100%;object-fit:contain;"><div class="gallery-nav"><button type="button" class="gallery-prev" aria-label="Foto anterior">‹</button><button type="button" class="gallery-next" aria-label="Foto siguiente">›</button></div><div class="gallery-dots"></div></div>
       <div class="copy">
         <span class="tag">Edición mensual · Exclusiva</span>
         <h3>El diseño del mes</h3>
@@ -400,8 +400,8 @@
       <span class="ship-tag">Envío incluido</span>
     </article>
 
-    <article class="item" data-viewer data-pattern="images/tote-blanco-{design}">
-      <div class="art"><img class="gallery-slide active" src="images/tote-blanco-trex.jpg" alt="Tote bag" style="width:100%;height:100%;object-fit:cover;"><div class="gallery-nav"><button type="button" class="gallery-prev" aria-label="Foto anterior">‹</button><button type="button" class="gallery-next" aria-label="Foto siguiente">›</button></div><div class="gallery-dots"></div></div>
+    <article class="item" data-viewer data-pattern="images/tote-ostra-{design}">
+      <div class="art"><img class="gallery-slide active" src="images/tote-ostra-trex.jpg" alt="Tote bag" style="width:100%;height:100%;object-fit:cover;"><div class="gallery-nav"><button type="button" class="gallery-prev" aria-label="Foto anterior">‹</button><button type="button" class="gallery-next" aria-label="Foto siguiente">›</button></div><div class="gallery-dots"></div></div>
       <h3>Tote bag</h3>
       <p class="desc">Para llevar la compra, los libros y alguna que otra verdad incómoda.</p>
       <p class="design-line">Un T-Rex con los brazos demasiado cortos para abrazar. Le entendemos.</p>
@@ -421,8 +421,8 @@
       <span class="ship-tag">Envío incluido</span>
     </article>
 
-    <article class="item" data-viewer data-mode="design">
-      <div class="art contain"><img class="gallery-slide active" src="images/diseno-trex.png" alt="Taza" style="width:100%;height:100%;object-fit:contain;"><div class="gallery-nav"><button type="button" class="gallery-prev" aria-label="Foto anterior">‹</button><button type="button" class="gallery-next" aria-label="Foto siguiente">›</button></div><div class="gallery-dots"></div></div>
+    <article class="item" data-viewer data-pattern="images/taza-{design}">
+      <div class="art"><img class="gallery-slide active" src="images/taza-trex.jpg" alt="Taza" style="width:100%;height:100%;object-fit:cover;"><div class="gallery-nav"><button type="button" class="gallery-prev" aria-label="Foto anterior">‹</button><button type="button" class="gallery-next" aria-label="Foto siguiente">›</button></div><div class="gallery-dots"></div></div>
       <h3>Taza</h3>
       <p class="desc">Para desayunar con alguien que por fin te entiende: el dibujo.</p>
       <p class="design-line">Un T-Rex con los brazos demasiado cortos para abrazar. Le entendemos.</p>
@@ -680,6 +680,12 @@
     if (swatches.length) swatches[0].classList.add('selected');
     if (designs.length) designs[0].classList.add('selected');
     updateImagen();
+  });
+
+  // Galeria de la edicion mensual: primero la camiseta, despues el dibujo.
+  document.querySelectorAll('.promo .art').forEach(function(artEl){
+    var gallery = setupGallery(artEl);
+    gallery.setSlides(['images/edicion-camiseta.jpg', 'images/diseno-bf.png'], 'Edición mensual', 'contain');
   });
 
   // Galeria fija de la edicion mensual (sin selectores: el diseno del mes
