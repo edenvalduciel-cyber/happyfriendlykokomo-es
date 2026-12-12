@@ -184,7 +184,7 @@
   .buy:hover{color:var(--bite);border-color:var(--bite);}
   .ship-tag{
     display:block;margin-top:8px;
-    font-size:0.72rem;color:var(--grey);
+    font-size:0.8rem;font-weight:600;color:var(--grey);
   }
 
   .promo{
@@ -299,13 +299,31 @@
     .item:not(:last-child){border-right:none;}
     .tagline p{font-size:3.3vw;}
   }
+
+  .ship-note{text-align:center;font-size:0.74rem;opacity:0.62;margin-top:3px;}
+  .legal{max-width:820px;margin:0 auto;padding:6px 18px 34px;}
+  .legal h2{text-align:center;}
+  .legal details{border-top:1px solid rgba(0,0,0,0.14);padding:11px 2px;}
+  .legal details:last-of-type{border-bottom:1px solid rgba(0,0,0,0.14);}
+  .legal summary{cursor:pointer;font-weight:600;font-size:0.95rem;}
+  .legal-body{font-size:0.86rem;line-height:1.55;padding-top:9px;}
+  .legal-body p{margin:0 0 8px;}
+  .legal-body ul{margin:0 0 8px;padding-left:18px;}
+
+  .ships{max-width:860px;margin:6px auto 34px;padding:0 16px;text-align:center}
+  .ships h2{font-size:1.15rem;margin:0 0 8px}
+  .ships .flags{font-size:1.3rem;line-height:1.9;letter-spacing:3px;margin:0}
+  .ships details{margin-top:8px}
+  .ships summary{cursor:pointer;font-size:0.85rem;text-decoration:underline}
+  .ships details p{font-size:0.85rem;line-height:1.55;margin:8px auto 0;max-width:640px}
+  .ships .ships-note{opacity:0.75}
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <header>
-    <div class="brand">Happy Friendly Kokomo <span class="ship-flags" title="Enviamos a todo el mundo">🇪🇸</span></div>
+    <div class="brand">Happy Friendly Kokomo <span class="ship-flags" title="Enviamos a 35 países">🇪🇸</span></div>
     <nav>
       <a href="#tienda">Tienda</a>
       <a href="#tallas">Guía de tallas</a>
@@ -323,6 +341,17 @@
       <p>Humor con <span>amor</span> y mala leche, dibujado a mano.</p>
     </div>
 
+
+  <section class="ships">
+    <h2>Enviamos a 35 países</h2>
+    <p class="flags">🇪🇸 🇵🇹 🇫🇷 🇩🇪 🇮🇹 🇧🇪 🇳🇱 🇱🇺 🇦🇹 🇮🇪 🇩🇰 🇸🇪 🇫🇮 🇵🇱 🇨🇿 🇸🇰 🇭🇺 🇸🇮 🇭🇷 🇷🇴 🇧🇬 🇬🇷 🇱🇹 🇱🇻 🇪🇪 🇲🇹 🇨🇾 🇬🇧 🇺🇸 🇨🇦 🇧🇷 🇯🇵 🇦🇺 🇨🇭 🇳🇴</p>
+    <details>
+      <summary>Ver la lista de países</summary>
+      <p>Alemania, Australia, Austria, Bélgica, Brasil, Bulgaria, Canadá, Chipre, Croacia, Dinamarca, Eslovaquia, Eslovenia, España, Estados Unidos, Estonia, Finlandia, Francia, Grecia, Hungría, Irlanda, Italia, Japón, Letonia, Lituania, Luxemburgo, Malta, Noruega, Países Bajos, Polonia, Portugal, Reino Unido, República Checa, Rumanía, Suecia y Suiza.</p>
+      <p class="ships-note">La taza y la edición mensual no están disponibles en Brasil ni en Japón.</p>
+    </details>
+  </section>
+
   <div class="promo" id="edicion">
     <div class="frame">
       <div class="art contain"><img class="gallery-slide active" src="images/edicion-camiseta.jpg" alt="Edición mensual" style="width:100%;height:100%;object-fit:contain;"><div class="gallery-nav"><button type="button" class="gallery-prev" aria-label="Foto anterior">‹</button><button type="button" class="gallery-next" aria-label="Foto siguiente">›</button></div><div class="gallery-dots"></div></div>
@@ -334,7 +363,7 @@
     <div class="strip">
       <span class="price">50 €</span>
       <a class="buy" href="https://buy.stripe.com/8x23cn64o9wQgCVdGsaMU0i">Comprar</a>
-      <span class="ship-tag" style="margin-top:0;">Envío incluido · Eliges talla y color al pagar</span>
+      <span class="ship-tag" style="margin-top:0;">Envío incluido · Eliges talla y color al pagar · No disponible en Brasil ni Japón</span>
     </div>
     </div>
     <p class="promo-note">El dibujo se imprime en la camiseta al pedirla.</p>
@@ -407,7 +436,7 @@
         <p><b>Impresión:</b> DTG, directa sobre la tela.</p>
         <p><b>Color:</b> natural (el de la foto).</p>
         <p><b>Talla:</b> única.</p>
-        <p><b>Entrega:</b> se produce en EE. UU. al pedirla y se envía a todo el mundo; envío en 5–15 días laborables.</p>
+        <p><b>Entrega:</b> se produce en EE. UU. al pedirla y se envía a los países de la lista de arriba; envío en 5–15 días laborables.</p>
         <p>El diseño se elige al pagar.</p>
       </div>
       <div class="price-row">
@@ -434,7 +463,7 @@
         <span class="price">17,95 €</span>
         <a class="buy" href="https://buy.stripe.com/fZu8wH50k6kE3Q9fOAaMU0h">Comprar</a>
       </div>
-      <span class="ship-tag">Envío incluido</span>
+      <span class="ship-tag">Envío incluido · No disponible en Brasil ni Japón</span>
     </article>
 
   </section>
@@ -480,7 +509,7 @@
     <h2>Envíos</h2>
     <p><b>El envío está incluido en todos los precios</b>: lo que ves en cada producto es lo que pagas, sin sorpresas al final.</p>
     <p>Cada pieza se imprime bajo demanda cuando la pides, en el taller más cercano a tu dirección (Europa, EE. UU., Reino Unido o Japón), y sale hacia tu casa. Los plazos de envío estimados (una vez impresa) son: <b>camiseta</b> 3–8 días laborables · <b>sudadera</b> 3–10 · <b>tote</b> 4–15 (se produce en EE. UU.) · <b>taza</b> 3–8 · <b>edición mensual</b> 3–8, según el destino.</p>
-    <p>Enviamos a todo el mundo, produciendo cerca de ti. La tienda en inglés (<a href="../happyfriendlykokomo-en/">EN</a>) es esta misma tienda en otro idioma: compra donde te sientas más cómodo; el dibujo irá en el idioma de la tienda donde compres.</p>
+    <p>Enviamos a los 35 países de la lista, produciendo cerca de ti. La tienda en inglés (<a href="../happyfriendlykokomo-en/">EN</a>) es esta misma tienda en otro idioma: compra donde te sientas más cómodo; el dibujo irá en el idioma de la tienda donde compres.</p>
   </section>
 
   <section class="info" id="devoluciones">
@@ -534,7 +563,56 @@
     <p>¿Dudas, problemas con un pedido o simplemente quieres decir hola? Escríbenos a <a href="mailto:edenvalduciel@gmail.com"><b>edenvalduciel@gmail.com</b></a> o por Instagram: <a href="https://www.instagram.com/happy_friendly_kokomo"><b>@happy_friendly_kokomo</b></a>. Respondemos en 1–2 días laborables.</p>
   </section>
 
-  <footer>
+  <section class="legal" id="legal">
+  <h2>Términos legales</h2>
+  <details><summary>Condiciones de venta</summary><div class="legal-body">
+<p><strong>Qué vendemos.</strong> Camisetas, sudaderas, bolsas de tela (totes) y tazas con ilustraciones de Kokomo. Ningún producto está fabricado de antemano: cada pieza se imprime cuando la pides (producción bajo demanda) en el taller de producción asignado a tu pedido.</p>
+<p><strong>Precios.</strong> El precio de cada producto es el que aparece en su ficha e <strong>incluye el envío estándar</strong>. Es el precio final: no se añade ningún cargo adicional al pagar, salvo que elijas una opción de envío exprés si se ofrece.</p>
+<p><strong>Cómo se compra.</strong> Eliges producto, diseño, color y talla, y pagas a través de Stripe, nuestro proveedor de pagos. El contrato de compra se entiende celebrado cuando recibes el correo de confirmación del pago. Podemos cancelar y reembolsar íntegramente cualquier pedido que no podamos producir (por ejemplo, por falta de stock del color o la talla elegidos).</p>
+<p><strong>Producción y plazos.</strong> Como cada pieza se fabrica para ti, el plazo total tiene dos partes:</p>
+<ul>
+<li><strong>Producción:</strong> normalmente de 2 a 5 días laborables desde la confirmación del pago.</li>
+<li><strong>Envío:</strong> una vez producido, el tránsito habitual es de 3 a 7 días laborables en la Unión Europea y de 5 a 10 días laborables en Estados Unidos. En el resto del mundo puede tardar más según el país.</li>
+</ul>
+<p>La <strong>bolsa de tela (tote)</strong> se produce en Estados Unidos para todos los pedidos, también los europeos: su plazo total habitual es de 10 a 20 días laborables. Los plazos son estimaciones de días laborables y pueden alargarse en periodos de alta demanda. En ningún caso el plazo de entrega superará los 30 días naturales desde la compra, salvo causa de fuerza mayor, en cuyo caso te avisaremos y podrás cancelar con reembolso completo.</p>
+<p><strong>Seguimiento.</strong> Cuando tu pedido salga del taller recibirás el número de seguimiento si el transportista lo facilita.</p>
+<p><strong>Factura.</strong> Recibirás el justificante de pago de Stripe por correo electrónico. Si necesitas factura, pídela en edenvalduciel@gmail.com indicando tu número de pedido.</p>
+  </div></details>
+  <details><summary>Devoluciones y desistimiento</summary><div class="legal-body">
+<p><strong>Productos dañados o mal impresos.</strong> Si tu pedido llega dañado, defectuoso o con un error de impresión, escríbenos a edenvalduciel@gmail.com en los <strong>30 días</strong> siguientes a la entrega y adjunta una foto del problema. Te enviaremos una <strong>reposición sin coste o te devolveremos el dinero</strong>, a tu elección. Esto es independiente de la garantía legal de conformidad, que también te ampara.</p>
+<p><strong>Errores de talla o de elección.</strong> Como cada pieza se imprime bajo pedido para ti, <strong>no aceptamos devoluciones por error de talla, color o diseño elegido, ni por cambio de opinión</strong>, sin perjuicio del derecho de desistimiento explicado a continuación en la medida en que resulte aplicable.</p>
+<p><strong>Derecho de desistimiento (consumidores en la UE).</strong> Si compras como consumidor desde la Unión Europea, tienes derecho a desistir de tu compra en un plazo de <strong>14 días naturales</strong> desde que recibes el producto, sin dar ninguna explicación, escribiéndonos a edenvalduciel@gmail.com. Si el desistimiento es aplicable a tu pedido, deberás devolver el producto en el mismo estado en que lo recibiste y te reembolsaremos el importe pagado, incluidos los gastos de envío estándar, en un máximo de 14 días desde que recibamos el producto o acredites su devolución; los gastos de la devolución corren por tu cuenta.</p>
+<p><strong>Excepción para productos confeccionados bajo pedido.</strong> La ley (art. 103.c del Texto Refundido de la Ley General para la Defensa de los Consumidores y Usuarios, y art. 16.c de la Directiva 2011/83/UE) excluye del derecho de desistimiento los bienes confeccionados conforme a las especificaciones del consumidor o claramente personalizados. Nuestros productos no existen antes de tu pedido: se imprimen uno a uno, con el diseño, el color y la talla que has elegido. Al comprar, reconoces esta forma de producción.</p>
+<p><strong>Formulario de desistimiento.</strong> Si el desistimiento es aplicable a tu compra, puedes usar este texto (no es obligatorio): «A la atención de Kokomo Happy Friendly, Kokomo Happy Friendly, edenvalduciel@gmail.com: Por la presente comunico que desisto de mi contrato de venta del siguiente bien: [producto], recibido el [fecha], pedido n.º [número]. Nombre: [tu nombre]. Domicilio: [tu domicilio]. Fecha: [fecha].»</p>
+<p><strong>Resolución de disputas.</strong> Si tenemos un desacuerdo, escríbenos primero a edenvalduciel@gmail.com e intentaremos resolverlo directamente. Como consumidor en España puedes acudir además a las oficinas municipales y autonómicas de información al consumidor y a las Juntas Arbitrales de Consumo. La antigua plataforma europea de resolución de litigios en línea (ODR) dejó de existir el 20 de julio de 2025, por lo que ya no es un canal disponible.</p>
+  </div></details>
+  <details><summary>Privacidad</summary><div class="legal-body">
+<p><strong>Quién trata tus datos.</strong> El responsable del tratamiento es Kokomo Happy Friendly. Contacto: edenvalduciel@gmail.com.</p>
+<p><strong>Qué datos tratamos y para qué.</strong></p>
+<ul>
+<li><strong>Datos del pedido</strong> (nombre, dirección de entrega, correo electrónico y detalle de la compra): los necesitamos para cobrar, fabricar y enviar tu pedido. Base jurídica: la ejecución del contrato de compra.</li>
+<li><strong>Datos de pago:</strong> los procesa directamente <strong>Stripe</strong>; nosotros no vemos ni guardamos el número completo de tu tarjeta. Base jurídica: ejecución del contrato.</li>
+<li><strong>Datos fiscales y contables</strong> (justificantes y facturas): los conservamos el tiempo que exige la normativa fiscal y contable. Base jurídica: obligación legal.</li>
+<li><strong>Correos que nos escribas</strong> (consultas, reclamaciones, fotos de productos dañados): para atenderte. Base jurídica: ejecución del contrato o tu consentimiento, según el caso.</li>
+</ul>
+<p><strong>Quién más interviene.</strong> Para que la tienda funcione compartimos los datos mínimos necesarios con estos encargados o corresponsables según su función: <strong>Stripe</strong> (pagos), <strong>Printify</strong> y el taller de producción asignado (fabricación y envío de tu pedido, lo que implica comunicarles tu nombre y dirección de entrega) y <strong>Cloudflare</strong> (alojamiento y seguridad de la web). Algunos de estos proveedores están fuera de la Unión Europea (por ejemplo, en Estados Unidos), con las garantías previstas en el RGPD para transferencias internacionales.</p>
+<p><strong>Cuánto tiempo los guardamos.</strong> Los datos del pedido, durante el tiempo necesario para gestionar la compra, las garantías y las obligaciones fiscales; después se bloquean y se eliminan.</p>
+<p><strong>Tus derechos.</strong> Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiéndonos a edenvalduciel@gmail.com; te responderemos en el plazo legal de un mes. También puedes reclamar ante la Agencia Española de Protección de Datos (AEPD) si consideras que no hemos tratado bien tus datos.</p>
+<p><strong>Cookies.</strong> Esta web es una página estática: no usa cookies de analítica, publicidad ni rastreo, y no muestra perfiles. Solo pueden emplearse cookies estrictamente técnicas e imprescindibles para que la web funcione y sea segura (por ejemplo, las del proveedor de alojamiento). Esas cookies están exentas de consentimiento según la normativa, por lo que <strong>esta web no necesita banner de cookies</strong> mientras no se añada ninguna herramienta de medición o marketing. El pago se realiza en la página de Stripe, que aplica su propia política de cookies.</p>
+<p>---</p>
+<p>### Fuentes oficiales consultadas</p>
+<ul>
+<li>Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico (LSSI), art. 10 (información general) y art. 22.2 (cookies). Texto consolidado, BOE-A-2002-13758.</li>
+<li>Real Decreto Legislativo 1/2007 — Texto Refundido de la Ley General para la Defensa de los Consumidores y Usuarios (TRLGDCU), arts. 97 (información precontractual), 102 (desistimiento de 14 días), 103.c (excepción de bienes confeccionados según especificaciones del consumidor o claramente personalizados), 105 (ampliación del plazo si no se informa) y Anexo B (modelo de formulario de desistimiento). Texto consolidado, BOE-A-2007-20555.</li>
+<li>Directiva 2011/83/UE, de 25 de octubre de 2011, sobre los derechos de los consumidores, art. 16.c (misma excepción en Derecho de la UE).</li>
+<li>Sentencia del TJUE de 21 de octubre de 2020, asunto C-529/19 (*Möbel Kraft*), sobre el alcance de la excepción de bienes confeccionados por encargo.</li>
+<li>Reglamento (UE) 2016/679 (RGPD), arts. 13 y 28 (información al interesado y encargados del tratamiento).</li>
+<li>Reglamento (UE) 2024/3228, de 19 de diciembre de 2024, que deroga el Reglamento (UE) n.º 524/2013 y suprime la plataforma europea de resolución de litigios en línea con efectos de 20 de julio de 2025: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403228</li>
+<li>Guía sobre el uso de las cookies de la Agencia Española de Protección de Datos (cookies estrictamente necesarias exentas de consentimiento).</li>
+</ul>
+  </div></details>
+</section>
+<footer>
     <div class="cols">
       <p>Contacto: <a href="mailto:edenvalduciel@gmail.com">edenvalduciel@gmail.com</a> · <a href="https://www.instagram.com/happy_friendly_kokomo">@happy_friendly_kokomo</a></p>
       <p>Hecho bajo demanda · Pago seguro con Stripe</p>
